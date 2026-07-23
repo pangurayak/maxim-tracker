@@ -6,3 +6,5 @@ Dibuat oleh Fadli Hanifan.
 
 ## Sedang mengembangkan Dashboard
 
+Belajar Git dengan VS Code
+
