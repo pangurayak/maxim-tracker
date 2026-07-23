@@ -1,0 +1,32 @@
+# Sistem
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+
+# Log
+*.log
+logs/
+
+# Cache
+cache/
+tmp/
+
+# Composer
+vendor/
+
+# Environment
+.env
+
+# Backup
+*.zip
+*.rar
+*.bak
+
+# Database lokal
+*.sql
+
+# File konfigurasi lokal (jika berisi password)
+config/koneksi_local.php
